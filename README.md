@@ -9,7 +9,7 @@ original git: https://github.com/asdlokj1qpi23/subconverter
 [![GitHub release](https://img.shields.io/github/release/asdlokj1qpi233/subconverter.svg)](https://github.com/asdlokj1qpi233/subconverter/releases)
 [![GitHub license](https://img.shields.io/github/license/asdlokj1qpi233/subconverter.svg)](https://github.com/tindy2013/subconverter/blob/master/LICENSE)
 
-[Docker README](https://github.com/asdlokj1qpi23/subconverter/blob/master/README-docker.md)
+[Docker README](README-docker.md)
 
 [中文文档](https://github.com/asdlokj1qpi23/subconverter/blob/master/README-cn.md)
 
@@ -27,7 +27,7 @@ original git: https://github.com/asdlokj1qpi23/subconverter
 For running this docker, simply use the following commands:
 ```bash
 # run the container detached, forward internal port 25500 to host port 25500
-docker run -d --restart=always -p 25500:25500 asdlokj1qpi23/subconverter:latest
+docker run -d --restart=always -p 25500:25500 ghcr.io/andrewgoal/subconverter:fix-groupid-extras
 # then check its status
 curl http://localhost:25500/version
 # if you see `subconverter vx.x.x backend` then the container is up and running
@@ -38,7 +38,7 @@ Or run in docker-compose:
 version: '3'
 services:
   subconverter:
-    image: asdlokj1qpi23/subconverter:latest
+    image: ghcr.io/andrewgoal/subconverter:fix-groupid-extras
     container_name: subconverter
     ports:
       - "15051:25500"
