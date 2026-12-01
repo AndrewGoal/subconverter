@@ -24,6 +24,8 @@ original git: https://github.com/asdlokj1qpi23/subconverter
   
 ## Docker
 
+Package page: https://github.com/AndrewGoal/subconverter/pkgs/container/subconverter
+
 For running this docker, simply use the following commands:
 ```bash
 # run the container detached, forward internal port 25500 to host port 25500
